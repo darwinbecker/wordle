@@ -21,6 +21,12 @@
     padding: 0 10px;
 }
 
+.info-version {
+    margin: 2em 10px 1em;
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
 .info .main h3 {
     margin-block-start: 1.2em;
     margin-block-end: 1em;

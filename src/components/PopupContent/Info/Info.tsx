@@ -134,6 +134,9 @@ export const Info = () => {
           </div>
         </ul>
       </div>
+      <p className="info-version">
+        Version: {process.env.REACT_APP_VERSION || "Nicht angegeben"}
+      </p>
     </div>
   );
 };

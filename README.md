@@ -144,6 +144,9 @@ npm run build
 ### 🌐 Deployment
 
 The application is hosted on **GitHub Pages**.
+The deployment workflow embeds the source commit SHA as the version shown at the
+bottom of the info popup. For other builds, set `REACT_APP_VERSION` before
+building; otherwise the popup shows that no version was provided.
 
 ## 📚 Credits & Data Sources
 

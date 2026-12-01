@@ -41,6 +41,8 @@ jobs:
 
       # Builds the React application
       - name: Build React application
+        env:
+          REACT_APP_VERSION: ${{ github.sha }}
         run: npm run build
 
       # Uploads the generated build files as a GitHub Pages artifact
